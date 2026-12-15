@@ -1,0 +1,5 @@
+__pycache__/
+data/
+.venv/
+*_ckpt.pt
+trained_network/SD1/10x5_ORIGINAL.pth

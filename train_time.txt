@@ -1,0 +1,2 @@
+model path: ./DANIEL_FJSP/trained_network/SD1/10x5+c16		training time: 4289.12		 local time: 20261215_005729
+model path: ./DANIEL_FJSP/trained_network/SD1/10x5+c32		training time: 4430.68		 local time: 20261215_020904
